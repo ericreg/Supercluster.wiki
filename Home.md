@@ -13,8 +13,12 @@ Here is a list of currently supported algorithms:
 * [ENN](http://www.ele.uri.edu/faculty/he/PDFfiles/ENN.pdf) (1st C# implementation)
 * [k-Means](https://en.wikipedia.org/wiki/K-means_clustering)
 
-## In the works
-Algorithms I am currently implementing for the next release
+## Next Release
 
+### Algorithms 
 * [DBSCAN](https://en.wikipedia.org/wiki/DBSCAN)
 * [OPTICS](https://en.wikipedia.org/wiki/OPTICS_algorithm)
+
+### Code
+* Refactor of the ENN code.
+* Maybe (maybe!) a KD-Tree implementation.
